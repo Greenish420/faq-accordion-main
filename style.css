@@ -1,0 +1,104 @@
+
+
+
+
+*{
+    cursor: default;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+
+
+body{
+    height: 100vh;
+    
+}
+
+
+.body{
+    background-color: #f9f0ffff;
+    width: 100%;
+    height: 100%;
+
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 40px;
+    box-shadow: 0 0 80px rgba(47, 21, 51, 0.18);
+    transform: translate(-50%,-50%);
+    background-color: rgb(255, 255, 255);
+    border-radius: 25px;
+    
+    width: 600px;
+    
+    position: absolute;
+    left: 50%;
+    top: 50%;
+}
+
+.header{
+    width: 100%;
+}
+.bracket{
+    cursor: pointer;
+    font-family: questions_font;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.bracket:hover{
+    cursor: pointer;
+    color: purple;
+    transition: 0.2s ease-in;
+}
+
+.bracket > p{
+
+    cursor: pointer;
+
+}
+button{
+    width: fit-content;
+    border: transparent;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.head__div{
+    align-items: center;
+    font-size: x-large;
+    margin-bottom: 15px;
+    font-family: header_font;
+    display: flex;
+    gap: 20px;
+}
+
+.head__div img{
+    width: 32px;
+}
+
+.text{
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, opacity 0.4s ease;
+    font-family: answer_font;
+    color: rgba(128, 128, 128, 0.696);
+}
+
+.text.active{
+    max-height: 500px;
+    opacity: 1;
+    
+}
+
+hr{
+    border-top: 0;
+}
